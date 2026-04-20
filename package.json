@@ -1,0 +1,19 @@
+{
+  "name": "pencil-patches",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "patch": "node scripts/apply-patches.mjs",
+    "patch:list": "node scripts/list-patches.mjs",
+    "patch:theme": "node scripts/apply-patches.mjs theme-reactive-default-theme",
+    "verify": "node scripts/verify-patches.mjs",
+    "verify:theme": "node scripts/verify-patches.mjs theme-reactive-default-theme",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "asar": "^3.2.0"
+  }
+}
